@@ -1,0 +1,80 @@
+{
+  "patterns": {
+    "마케터→PM": {
+      "courses": [
+        {
+          "id": "mkt-pm-1",
+          "title": "프로덕트 매니지먼트 입문",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=프로덕트+매니지먼트",
+          "matchKeywords": ["프로덕트 매니지먼트", "PM 입문", "프로덕트 전략"]
+        },
+        {
+          "id": "mkt-pm-2",
+          "title": "UX 리서치 기초",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=UX+리서치",
+          "matchKeywords": ["UX 리서치", "사용자 인터뷰", "고객 발견"]
+        },
+        {
+          "id": "mkt-pm-3",
+          "title": "SQL 데이터 분석 입문",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=SQL+입문",
+          "matchKeywords": ["SQL 입문", "데이터 분석 SQL"]
+        }
+      ]
+    },
+    "개발자→PM": {
+      "courses": [
+        {
+          "id": "dev-pm-1",
+          "title": "프로덕트 매니지먼트 입문",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=프로덕트+매니지먼트",
+          "matchKeywords": ["프로덕트 매니지먼트", "PM 입문"]
+        },
+        {
+          "id": "dev-pm-2",
+          "title": "비즈니스 전략 및 사업 기획",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=비즈니스+전략",
+          "matchKeywords": ["비즈니스 전략", "사업 기획", "BM 설계"]
+        },
+        {
+          "id": "dev-pm-3",
+          "title": "UX/UI 기획 실무",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=UX+기획",
+          "matchKeywords": ["UX 기획", "와이어프레임", "사용자 경험"]
+        }
+      ]
+    },
+    "기획자→PM": {
+      "courses": [
+        {
+          "id": "planner-pm-1",
+          "title": "데이터 분석 입문",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=데이터+분석+입문",
+          "matchKeywords": ["데이터 분석", "GA4", "데이터 기반 의사결정"]
+        },
+        {
+          "id": "planner-pm-2",
+          "title": "SQL 데이터 분석",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=SQL+데이터+분석",
+          "matchKeywords": ["SQL", "데이터 쿼리"]
+        },
+        {
+          "id": "planner-pm-3",
+          "title": "프로덕트 매니지먼트 심화",
+          "platform": "inflearn",
+          "url": "https://www.inflearn.com/courses?s=프로덕트+매니지먼트",
+          "matchKeywords": ["프로덕트 매니지먼트", "로드맵", "OKR"]
+        }
+      ]
+    }
+  },
+  "fallbackSearchUrl": "https://www.inflearn.com/courses?s="
+}
